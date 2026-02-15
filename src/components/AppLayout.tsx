@@ -49,7 +49,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
                 <GraduationCap className="h-5 w-5 text-sidebar-primary-foreground" />
               </div>
               <span className="font-display font-bold text-lg text-sidebar-primary">
-                PrepaENEM
+                Egua do Saber
               </span>
             </div>
           )}
